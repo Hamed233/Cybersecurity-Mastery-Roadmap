@@ -827,6 +827,7 @@ Progress through each phase sequentially, but feel free to dive deeper into topi
   - [RangeForce](https://www.rangeforce.com/) - Hands-on cybersecurity training
   - [Pluralsight](https://www.pluralsight.com/browse/information-cyber-security) - IT and security courses
   - [Udemy](https://www.udemy.com/courses/it-and-software/network-and-security/) - Various security courses
+  - [Certopolis](https://certopolis.com/?src=awesome-cyber-roadmap) - Free practice questions for CompTIA Security+, Network+, A+ and CISSP, played as a town-building game
 
 - **Practice Environments**
   - [Damn Vulnerable Web Application (DVWA)](https://github.com/digininja/DVWA) - Vulnerable web application
