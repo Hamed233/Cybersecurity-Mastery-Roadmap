@@ -980,6 +980,7 @@ Progress through each phase sequentially, but feel free to dive deeper into topi
 - [OSINT Framework](https://osintframework.com/) - Collection of OSINT tools
 - [Sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username
 - [IntelTechniques](https://inteltechniques.com/tools/) - OSINT tools collection
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 
 ## Certifications Guide
 
