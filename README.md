@@ -732,6 +732,7 @@ Progress through each phase sequentially, but feel free to dive deeper into topi
     - [Certification Comparison](https://pauljerimy.com/security-certification-roadmap/)
     - [Cybersecurity Certification Guide](https://www.cybersecurityeducation.org/certifications/)
     - [Reddit r/cybersecurity Certification Guides](https://www.reddit.com/r/cybersecurity/wiki/index/#wiki_certification_questions)
+    - [Certifications in Job Postings](https://cyberjobs.cc/cybersecurity-certifications?utm_source=cybersecurity-mastery-roadmap) - Which certifications open security job postings ask for, by specialty, and what the roles naming each one pay
   - **Practical Exercises**:
     - Create a personalized certification roadmap
     - Build a study plan for your target certification
