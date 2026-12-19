@@ -859,6 +859,7 @@ Progress through each phase sequentially, but feel free to dive deeper into topi
 - [Black Hat](https://www.youtube.com/user/BlackHatOfficialYT) - Conference presentations
 - [DEFCONConference](https://www.youtube.com/user/DEFCONConference) - Conference presentations
 - [SANS Offensive Operations](https://www.youtube.com/c/SANSOffensiveOperations) - Offensive security techniques
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) - Live 24/7 cybersecurity news: outages, breaches, ransomware claims, CVEs and CISA alerts
 
 ## Cybersecurity Tools
 
