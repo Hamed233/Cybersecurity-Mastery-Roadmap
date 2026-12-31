@@ -771,7 +771,7 @@ Progress through each phase sequentially, but feel free to dive deeper into topi
     - Contribute to security tools and research
 
 - **Finding Cybersecurity Jobs**
-  - [FortHire](https://forthire.com/?utm_source=cybersecurity-mastery-roadmap&utm_medium=directory&utm_campaign=directories-20261230) - Cybersecurity-only job listings with zero reposts.
+  - [FortHire](https://forthire.com/) - Cybersecurity-only job listings with zero reposts.
 
 ## Learning Resources
 
