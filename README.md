@@ -770,6 +770,9 @@ Progress through each phase sequentially, but feel free to dive deeper into topi
     - Participate in bug bounty programs
     - Contribute to security tools and research
 
+- **Finding Cybersecurity Jobs**
+  - [FortHire](https://forthire.com/) - Cybersecurity-only job listings with zero reposts.
+
 ## Learning Resources
 
 ### Books
