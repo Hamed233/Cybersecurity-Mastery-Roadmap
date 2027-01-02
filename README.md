@@ -1385,6 +1385,7 @@ Progress through each phase sequentially, but feel free to dive deeper into topi
 - [VirusTotal](https://www.virustotal.com/) - Analyze suspicious files and URLs
 - [Any.Run](https://any.run/) - Interactive malware analysis
 - [Hybrid Analysis](https://www.hybrid-analysis.com/) - Free malware analysis service
+- [Scanify](https://scanify.to/) - Checks links, files, QR codes and IP addresses for phishing and malware
 - [Cuckoo Sandbox](https://cuckoosandbox.org/) - Automated malware analysis
 - [MITRE ATT&CK](https://attack.mitre.org/) - Knowledge base of adversary tactics and techniques
 - [OWASP](https://owasp.org/) - Open Web Application Security Project resources
